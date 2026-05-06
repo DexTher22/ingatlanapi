@@ -36,13 +36,6 @@
       "baseArea": 98
     },
     {
-      "id": 6,
-      "type": "rent",
-      "price": 90,
-      "city": "Pécs",
-      "baseArea": 72
-    },
-    {
       "type": "sale",
       "price": 68500,
       "city": "Hatvan",
@@ -62,6 +55,13 @@
       "city": "Pécs",
       "baseArea": 59,
       "id": 9
+    },
+    {
+      "id": 10,
+      "type": "aaa",
+      "price": 0,
+      "city": "",
+      "baseArea": 0
     }
   ]
 }
